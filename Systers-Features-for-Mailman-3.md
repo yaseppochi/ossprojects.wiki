@@ -12,4 +12,5 @@ Due to the complexity of this project, it would be good if the student was famil
 * Difficulty: Intermediate to Advanced
 
 ## Mentors
-Ana Cutillas
+* Ana Cutillas
+* Steve Turnbull (yaseppochi @Freenode, @github; @xemacs.org I'm stephen)
