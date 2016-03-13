@@ -38,6 +38,12 @@ There are many volunteers at the Peace Corps and PC works with colleges and univ
 * Framework: iOS SDK
 * Difficulty: Novice to Intermediate
 
-### Mentors
-* [Finda Ogburu](http://ihudiyaogburu.com/) (Washington, D.C.)
-* More mentors TBA
+## Mentors
+### Android
+* Mentors TBA
+
+### iOS
+* [Bruno] (https://github.com/sandarumk) (Colombo)
+
+### HTML
+* [Khushali]() ()
